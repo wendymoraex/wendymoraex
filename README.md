@@ -1,4 +1,4 @@
-## Welcome, I'm Wendy ✨
+## Hey, I'm Wendy ✨
 <!--
 **wendymoraex/wendymoraex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
